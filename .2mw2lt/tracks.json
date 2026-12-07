@@ -1,0 +1,30 @@
+{
+  "repo": "2mw2lt-demo/2mw2lt-demo",
+  "index": ".2mw2lt/README.md",
+  "lanes": [
+    {
+      "id": "release",
+      "name": "Release",
+      "hue": "blue",
+      "prefixes": ["release/", "feat/release", "fix/release", "docs/release"],
+      "outcome": "A version reaches users on the date the team planned, with notes that say what changed and a checkout that works. Not: what a first-time user sees when they sign up (Onboarding), or the runtime and dependencies everything is built on (Platform).",
+      "ms": "Every planned release ships on its week, with no rollback."
+    },
+    {
+      "id": "onboarding",
+      "name": "Onboarding",
+      "hue": "green",
+      "prefixes": ["feat/onboarding", "fix/onboarding", "feat/signup", "fix/signup", "feat/welcome", "fix/welcome"],
+      "outcome": "A new user goes from sign-up to their first useful result quickly, guided by clear copy and a welcome that tells them what to do next. Not: shipping the version that carries it (Release), or the libraries and runtime underneath (Platform).",
+      "ms": "A new user reaches their first result in under five minutes."
+    },
+    {
+      "id": "platform",
+      "name": "Platform",
+      "hue": "purple",
+      "prefixes": ["feat/platform", "fix/platform", "deps/", "chore/deps", "feat/runtime", "fix/runtime"],
+      "outcome": "The product runs on a supported runtime and dependencies with no known vulnerabilities, so the work above it is never blocked by what it stands on. Not: deciding what a release contains (Release), or how a new user is welcomed (Onboarding).",
+      "ms": "Every dependency on a supported version, with no open advisory older than a week."
+    }
+  ]
+}
